@@ -1,6 +1,6 @@
 {
   "$schema": "../../schema/entry.schema.json",
-  "id": "Nielson3-my-workspace",
+  "id": "nielson3-roxbee",
   "kind": "workspace",
   "name": "RoxBee",
   "summary": "MusicBee-like layout for rox",
